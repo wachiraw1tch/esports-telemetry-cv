@@ -203,7 +203,7 @@ def main():
                         )
                     )
 
-                # กลุ่มพื้นที่ปะทะ (DBSCAN Clusters)
+                
                 palette = px.colors.qualitative.Set1
                 for cid in sorted(
                     c for c in clustered_pts["cluster_id"].unique() if c != -1
