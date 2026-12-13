@@ -32,3 +32,30 @@ seaborn
 plotly
 streamlit
 "@ | Set-Content -Path requirements.txt -Encoding UTF8
+
+# Python & Virtual Environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Raw Videos, Extracted Frames & Training Artifacts (หนักเกินไปสำหรับ GitHub)
+data/raw_videos/
+data/frames/
+data/yolo_dataset/
+data/auto_label_batch/
+runs/
+*.mp4
+*.mkv
+*.mov
+*.ts
+
+# Base pretrained weights (Ultralytics โหลดเองได้ เก็บเฉพาะ custom models/pubg_player_v2.pt)
+yolov8*.pt
+models/best.pt
+
+# Temp / Debug Scripts & OS
+debug_ocr.py
+.DS_Store
+Thumbs.db

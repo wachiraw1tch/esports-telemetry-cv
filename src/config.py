@@ -5,18 +5,14 @@ RAW_VIDEO_DIR = BASE_DIR / "data" / "raw_videos"
 FRAMES_DIR = BASE_DIR / "data" / "frames"
 PROCESSED_DIR = BASE_DIR / "data" / "processed"
 ASSETS_DIR = BASE_DIR / "assets"
+MODELS_DIR = BASE_DIR / "models"
+YOLO_MODEL_PATH = MODELS_DIR / "pubg_player_v2.pt"
 
-# พิกัด ROI (Region of Interest) สำหรับคลิปความละเอียด 1920x1080 (Full HD)
-# รูปแบบ: (y1, y2, x1, x2) -> (ขอบบน, ขอบล่าง, ขอบซ้าย, ขอบขวา)
+MINIMAP_ROI = (0, 1040, 415, 1505)
 
-# 1. กรอบ Minimap มุมขวาล่างของจอ PUBG
-MINIMAP_ROI = (785, 1055, 1625, 1895)
+TEAMS_ROI   = (1048, 1078, 720, 775)    # เฉพาะเลข 16
+ALIVE_ROI   = (1048, 1078, 885, 955)    # เฉพาะเลข 57
+PHASE_ROI   = (1048, 1078, 1070, 1130)  # เฉพาะเลข 4
+TIME_ROI    = (1048, 1078, 1225, 1310)  
 
-# 2. กรอบตัวเลขจำนวนคนเหลือ (ALIVE) มุมขวาบน
-ALIVE_ROI = (25, 65, 1810, 1885)
-
-# 3. กรอบ Kill Feed มุมขวาบน (ใต้เลข Alive ลงมา)
-KILLFEED_ROI = (85, 280, 1450, 1895)
-
-# ตั้งค่าความถี่ในการดึงภาพ (ดึงทุกๆ กี่วินาที)
 SAMPLE_INTERVAL_SEC = 1.0
